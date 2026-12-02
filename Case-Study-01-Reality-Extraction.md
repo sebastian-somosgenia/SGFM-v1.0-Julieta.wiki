@@ -11,7 +11,7 @@ We analyzed the visual data and applied the **SGFM Julieta Framework** to struct
 ## 📥 The Prompt (Free Download)
 We believe in open testing. You can download the exact prompt used for this generation directly from the root of this repository.
 
-👉 **File:** [`prompt.txt`](wikiflow/Case-Study/Reality-Extraction/prompt.txt)
+👉 **File:** [`prompt.txt`](https://github.com/sebastian-somosgenia/SGFM-v1.0-Julieta/blob/main/wikiflow/Case-Study/Reality-Extraction/prompt.txt)
 
 ### How to test it:
 1. Download the `prompt.txt` file.
@@ -20,15 +20,15 @@ We believe in open testing. You can download the exact prompt used for this gene
 
 ## 🖼️ Results
 *   **Source Image:** Real photograph By Gobonobo - Own work, CC BY-SA 3.0, [link](https://commons.wikimedia.org/wiki/Special:Redirect/page/133660499)
-![Source Image](wikiflow/Case-Study/Reality-Extraction/original.jpg)
+![Source photograph](https://github.com/sebastian-somosgenia/SGFM-v1.0-Julieta/raw/main/wikiflow/Case-Study/Reality-Extraction/original.jpg)
 
 *   **Generated Variations:** 3 perspectives + 1 Camera Pan Video.
 
-![Source Image](wikiflow/Case-Study/Reality-Extraction/imagen_01.jpg)
-![Source Image](wikiflow/Case-Study/Reality-Extraction/imagen_02.jpg)
-![Source Image](wikiflow/Case-Study/Reality-Extraction/imagen_03.jpg)
+![Generated variation 1](https://github.com/sebastian-somosgenia/SGFM-v1.0-Julieta/raw/main/wikiflow/Case-Study/Reality-Extraction/imagen_01.jpg)
+![Generated variation 2](https://github.com/sebastian-somosgenia/SGFM-v1.0-Julieta/raw/main/wikiflow/Case-Study/Reality-Extraction/imagen_02.jpg)
+![Generated variation 3](https://github.com/sebastian-somosgenia/SGFM-v1.0-Julieta/raw/main/wikiflow/Case-Study/Reality-Extraction/imagen_03.jpg)
 
-![Source Image](wikiflow/Case-Study/Reality-Extraction/video.mp4)
+👉 **[Camera pan video (MP4)](https://github.com/sebastian-somosgenia/SGFM-v1.0-Julieta/blob/main/wikiflow/Case-Study/Reality-Extraction/video.mp4)**
 
 ---
 ### 📚 Official Bibliography & Further Reading
