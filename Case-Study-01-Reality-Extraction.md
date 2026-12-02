@@ -19,7 +19,9 @@ We believe in open testing. You can download the exact prompt used for this gene
 3. Compare the spatial consistency with the original photo and our generated results.
 
 ## 🖼️ Results
-*   **Source Image:** Real photograph By Gobonobo - Own work, CC BY-SA 3.0, [link](https://commons.wikimedia.org/wiki/Special:Redirect/page/133660499)
+
+*   **Source Image:** Real photograph By Gobonobo - Own work, CC BY-SA 3.0, [https://commons.wikimedia.org/wiki/Special:Redirect/page/133660499](https://commons.wikimedia.org/wiki/Special:Redirect/page/133660499)
+
 ![Source photograph](https://github.com/sebastian-somosgenia/SGFM-v1.0-Julieta/raw/main/wikiflow/Case-Study/Reality-Extraction/original.jpg)
 
 *   **Generated Variations:** 3 perspectives + 1 Camera Pan Video.
